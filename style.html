@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="main.css"> 
+    <style>
+    h2,
+    h3 {
+    color: blue;
+    }
+
+    ol {
+    list-style-type: circle;
+    color: blue
+    }
+
+    ul {
+    list-style-type: decimal;
+    color: green;
+    text-decoration: overline;
+    text-transform: uppercase;
+    text-align: center;
+    }
+
+    li {
+    margin: auto;
+    }
+
+    .input {
+    /* classelector */
+    color: blue;
+    background-color: aqua;
+
+    }
+
+    #fname {
+    /* idselector */
+    color: red;
+    background-color: green;
+    }
+
+    div p {
+    /* descendent selector */
+    color: red;
+    font-size: 20px;
+    }
+
+    div>p {
+    /* child selector */
+    color: green;
+    font-weight: bold;
+    }
+
+    div+p {
+    /* adjacent sibling selector */
+    color: pink
+    }
+
+    div~p {
+    /* genral sibling selector */
+    color: black;
+    background-color: orange
+    }
+
+    button:hover {
+    /* pseudo :hover selector */
+    cursor: pointer;
+
+    }
+    button:active{
+        background-color:blue;
+    }
+    input:focus{
+      border:5px solid blue;
+    }
+    button {
+    color: blue;
+    background-color: turquoise;
+    }
+    li:nth-child(odd){
+    /* tag name:nthchild selector */
+    color:aqua;
+    }
+    input[type="text"]{
+    color:blue;
+    background-color: green;
+    }
+    input[type="range"]{
+        background-color: green;
+    }
+    input:not([disabled]){
+    background-color: blue;
+
+    }
+    </style>
+</head>
+
+<body>
+    <p style="color:red;">thi is a inlinecsss</p>
+    <h1>this is external css</h1>
+    <h2>oredered example</h2>
+    <ol>
+        <a href="#">home</a>
+        <a href="#">about</a>
+        <a href="#">contact</a>
+    </ol>
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ol>
+    <h3>Unordered Example</h3>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <label for="fname">first name</label>
+    <input type="text" disbled class="input" name="fname" id="fname" placeholder="enter fname">
+    <label for="lname">last name</label>
+    <input type="text" disabled class="input" name="lname" id="lname" placeholder="enter lname">
+    <input type="range" id="range" min="10" max="100">
+    <button>submit</button>
+    <div>
+        <p>this is sandeep</p>
+        <p>this is harish</p>
+    </div>
+    <p>this is somalia</p>
+</body>
+
+</html>

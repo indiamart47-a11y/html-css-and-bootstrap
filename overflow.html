@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow</title>
+    <style>
+        .overflow {
+            height: 100px;
+            width: 200px;
+            border: 2px dotted red;
+            outline: 3px solid blue;
+            overflow: auto;
+            /*break the lines which not fit ina line*/
+            overflow-wrap: break-word;
+            overflow-x:scroll;
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="overflow">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Recusandae ducimus deleniti voluptatem nisi
+            distinctio soluta repellendus modi, dolore eius a, explicabo suscipit excepturi ipsum possimus, eveniet
+            exercitationem asperiores assumenda expedita.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus repellendus molestias aliquam et
+            explicabo corrupti ipsam maiores illum culpa neque itaque v
+            eniam qui, vero doloremque animi sed eaque fugiat atque.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Similique, placeat! Esse unde animi quas, aliquid,
+            consectetur necessitatibus pariatur quis ullam voluptate quisquam nam excepturi repellat iste ad molestias
+            rem velit.</p>
+    </div>
+</body>
+
+</html>

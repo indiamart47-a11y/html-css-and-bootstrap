@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box models</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <style>
+        #class {
+            width: 300px;
+            /* padding-top:40px;
+     padding-right:20px;
+     padding-bottom: 20px;
+     padding-left:40px; */
+            padding: 30px 5px 40px 30px;
+            border: 3px solid transparent;
+            margin: 10px 20px 10px 20px;
+            border-radius: 50%;
+            box-sizing: border-box;
+            border-image: url('../WhatsApp\ Image\ 2026-02-19\ at\ 3.31.54\ PM.jpeg') 30 30 30 30 repeat;
+            border-image-repeat: stretch;
+            border-image-width: auto;
+            border-left: 1px solid black;
+            border-right: 3px dashed red;
+
+        }
+
+        #para {
+            margin: 20px;
+            padding: 30px;
+            width: 200px;
+            height: 100px;
+            border: thick double red;
+            outline: 2px groove yellow;
+            border-top-right-radius: 30px;
+        }
+
+        #o {
+            text-align: center;
+            text-transform: capitalize;
+            text-decoration: underline;
+            text-indent: 50px;
+            text-shadow: 3px 3px 4px red;
+            border-image: url(../WhatsApp\ Image\ 2026-02-19\ at\ 3.31.54\ PM.jpeg) 30 30 30 30 repeat;
+            border-image-repeat: stretch;
+            font-size: 20px;
+            font-style: italic;
+            font-family: sans-serif;
+            font-weight: bold;
+            background-image: url(../../Pictures/Screenshot\ 2024-11-15\ 122439.png);
+            background-size: cover;
+            background-repeat: repeat;
+            background-attachment: scroll;
+            background-position:bottom;
+            border-image-width: 20px;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #E55D87 0%, #5FC3E4 51%, #E55D87 100%);
+        }
+
+        .btn-grad {
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+            outline: none;
+            border: none;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            color: #fff;
+            text-decoration: none;
+        }
+        .box{
+            font-size:30px;
+            font-weight:bold;
+            text-transform:capitalize;
+            text-align:center;
+            text-decoration:none;
+            color:green;
+            text-shadow:5px 6px 7px green ;
+            line-height:2;
+            letter-spacing:2px;
+            word-spacing:3px;
+            background-size:cover;
+            background-position:scroll;
+            background-color:tomato;
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+            margin:20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="class">
+        <p>this is para1</p>
+        <p>this is para2</p>
+        <p>this is para3</p>
+        <p>this is para4</p>
+    </div>
+    <div id="para">
+        <p>this is para1</p>
+        <p>this is para2</p>
+        <p>this is para3</p>
+        <p>this is para4</p>
+
+    </div>
+    <div id="o">
+        lorem ipsum dolor sit amet consectetur adipisicing elit
+        . Voluptas, cumque. Lorem ipsum dolor sit amet consectet
+        ur adipisicing elit. Voluptas, cumque.
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas,
+        cumque. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Voluptas, cumque.
+    </div>
+    <button class="btn-grad">submit</button>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas rem tenetur aperiam quaerat libero natus corporis voluptatum minus esse maiores, voluptatibus veritatis. Facere dolore dolor possimus. Velit consequatur iste eius!
+      lorem ipsum dolor sit amet consectetur adipisicing elit. Quas rem tenetur aperiam quaerat libero natus corporis voluptatum minus esse maiores, voluptatibus veritatis. Facere dolore dolor possimus. Velit consequatur iste eius!
+      lorem ipsum dolor sit amet consectetur adipisicing elit. Quas rem tenetur aperiam quaerat libero natus corporis voluptatum minus esse maiores, voluptatibus veritatis. Facere dolore dolor possimus. Velit consequatur iste eius!
+    </div>
+</body>
+</html>

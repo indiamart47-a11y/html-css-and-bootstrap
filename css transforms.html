@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS transforms</title>
+    <style>
+        p {
+            color: red;
+            border: 2px solid blue;
+            height: auto;
+            width: auto;
+            transform: translate3d(30px, 50px, 60px);
+            transform: rotate3d(2, 2, 2, 80deg);
+            transform: scale3d(1, 1, 1);
+        }
+
+        .m {
+            transform: translate(100px, 200px);
+            transform: rotatex("27deg");
+            transform: roatateY("40deg");
+            transform: rotateZ('45deg');
+            transform: scale3d(1.3, 1.5, 0.8);
+            transform: skewx(20dg);
+            transform: skew(15deg);
+
+        }
+    @keyframes rotateBtn{
+            0%{margin-top: -30vh;transform: rotate(45deg);}
+            30%{margin-right:-20vh;transform: rotateY(180deg);}
+            60%{margin-bottom:-10vh; transform:rotate3d(270deg);}
+            100%{margin-left:0vh;transform:rotate3d(360deg);}
+        }
+    button{
+       animation:rotateBtn 2s normal 500ms infinite;
+    
+    }
+    div{
+    border:2px solid black;
+   }
+
+    </style>
+</head>
+
+<body>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis cupiditate illo, accusamus et ratione quaerat
+        eos temporibus harum debitis facilis. Eum aliquid dolores atque nostrum laudantium modi quibusdam est officia!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. At officiis commodi placeat eaque quo tempora earum
+        dolor veritatis, ipsa modi! Iusto itaque earum harum qui sed facilis quas dolores eligendi!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam adipisci perspiciatis dolorum architecto cum
+        necessitatibus consequatur sequi molestias, qui expedita temporibus ut? Deserunt molestias ea impedit aperiam
+        molestiae labore blanditiis.
+    </p>
+   
+    <p class="m">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis cupiditate illo, accusamus et ratione quaerat
+        eos temporibus harum debitis facilis. Eum aliquid dolores atque nostrum laudantium modi quibusdam est officia!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. At officiis commodi placeat eaque quo tempora earum
+        dolor veritatis, ipsa modi! Iusto itaque earum harum qui sed facilis quas dolores eligendi!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam adipisci perspiciatis dolorum architecto cum
+        necessitatibus consequatur sequi molestias, qui expedita temporibus ut? Deserunt molestias ea impedit aperiam
+        molestiae labore blanditiis.
+    </p>
+    <div>
+        <h1>login</h1>
+        <label for="email">email:</label>
+        <input type="text" placeholder="enter email" id="email" required autocomplete="additional-name"><br>
+        <label for="passowrd">password:</label>
+        <input type="password" placeholder="enter your password" id="passowrd"><br>
+        <button type="submit" >login</button>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css positioning</title>
+    <style>
+        div {
+            position: absolute;
+            bottom:20px;
+            color: red;
+            border: 2px solid blue;
+            margin:400px;
+        }
+        .i{
+          position: relative;
+          color:blue;
+          left:70px;
+          border:2px dashed orange;
+          margin:400px;
+        }
+        .i::first-line{
+            color:red;
+        }
+        .j{
+            margin-right:40px;
+            position:sticky;
+            right:20px;
+            border:3px solid green;
+        }
+        .k{
+            margin-bottom:40px;
+            position:fixed;
+            border-style:dashed;
+            border-color:aquamarine;
+        }
+        .l{
+          bottom:20px;
+          position:fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, sunt? Atque quos, id ea, enim suscipit
+            repellendus adipisci ipsam obcaecati excepturi autem quo? At, iusto ex! Architecto veniam numquam
+            reiciendis.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dignissimos consequatur atque quos quam
+            repudiandae impedit itaque vero vel eum eos cumque nemo, illum delectus ea. Soluta magnam natus inventore.
+        </p>
+    </div>
+    <div class="i">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, sunt? Atque quos, id ea, enim suscipit
+            repellendus adipisci ipsam obcaecati excepturi autem quo? At, iusto ex! Architecto veniam numquam
+            reiciendis.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dignissimos consequatur atque quos quam
+            repudiandae impedit itaque vero vel eum eos cumque nemo, illum delectus ea. Soluta magnam natus inventore.
+        </p>
+    </div>
+   <div class="j">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, sunt? Atque quos, id ea, enim
+                suscipit repellendus adipisci ipsam obcaecati excepturi autem quo? At, iusto ex! Architecto veniam
+                numquam reiciendis.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dignissimos consequatur atque quos
+                quam repudiandae impedit itaque vero vel eum eos cumque nemo, illum delectus ea. Soluta magnam natus
+                inventore.
+            </p>
+        </div>
+        <div class="k">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, sunt? Atque quos, id ea, enim
+                    suscipit repellendus adipisci ipsam obcaecati excepturi autem quo? At, iusto ex! Architecto veniam
+                    numquam reiciendis.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dignissimos consequatur atque
+                    quos quam repudiandae impedit itaque vero vel eum eos cumque nemo, illum delectus ea. Soluta magnam
+                    natus inventore.
+                </p>
+      </div>
+      <img src="../WhatsApp Image 2026-02-19 at 3.31.54 PM.jpeg" class="l" height="100px"  width="500px">
+</body>
+
+</html>

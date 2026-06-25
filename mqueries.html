@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media queries</title>
+    <style>
+        @media screen and (max-width:768px) and (orientation: portrait) {
+            p {
+                height: 100px;
+                width: 200px;
+                border: 2px solid red;
+                color: blue;
+                overflow: hidden;
+
+            }
+        }
+
+            @media screen and (min-width:788px) and (max-width:1200px) and (orientation:landscape) {
+                #cont {
+                    height: 200px;
+                    width: 200px;
+                    color: blue;
+                    border: 2px;
+
+                }
+                        }
+        @media only screen and (max-width:768px) {
+            #s {
+                height: 100px;
+                width: 200px;
+                border: 2px solid red;
+                color: blue;
+                overflow: hidden;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="p">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam praesentium fugiat autem eligendi officia?
+            Adipisci, magnam necessitatibus! Sed iste consectetur minus consequuntur, quisquam eligendi adipisci
+            ducimus, eius harum minima dolor.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam tenetur molestias quam optio, minus
+            blanditiis soluta consequatur fugit, animi, nostrum error. Quas aperiam repellendus dolor illum. Ullam nulla
+            aperiam laudantium.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam praesentium fugiat autem eligendi officia?
+            Adipisci, magnam necessitatibus! Sed iste consectetur minus consequuntur, quisquam eligendi adipisci
+            ducimus, eius harum minima dolor.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam tenetur molestias quam optio, minus
+            blanditiis soluta consequatur fugit, animi, nostrum error. Quas aperiam repellendus dolor illum. Ullam nulla
+            aperiam laudantium.</p>
+    </div>
+    <div id="cont"></div> <p>
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam praesentium fugiat autem eligendi officia?
+        </p>
+    </div>
+    <div id="s">
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam praesentium fugiat autem eligendi officia? 
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam praesentium fugiat autem eligendi officia?
+        
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo elements</title>
+    <style>
+        p::after{
+            content:"Lorem ipsum dolor sit amet consectetur adipisicing el";
+            color:red;
+            font-size:10px;
+        }
+        p::before{
+            content: "onsectetur adipisicing elit. Illum architecto, numquam non aliquid eum reiciendis lab";
+            color:red;
+            font-size:1rem;
+        }
+        a::after{
+        color:red;
+        }
+        p::selection{
+            color:aqua;
+            background-color:green;
+        }
+        p::first-line{
+            color:blue;
+        }
+
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum architecto, numquam non aliquid eum reiciendis labore quae asperiores sed est, in cumque sunt ducimus ipsam! Minus veniam dolorum quasi recusandae!</p>
+     <a href="www.bytesplash.com" >check</a>
+     <a href="#">9985492839</a>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, eveniet veritatis placeat, similique nesciunt adipisci sunt accusantium atque, vel quidem soluta voluptate minus exercitationem pariatur quia. Enim corrupti ducimus et?</p>
+</body>
+</html>
